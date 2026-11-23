@@ -24,6 +24,10 @@
 -keep class org.depparse.Sentence { *; }
 #noinspection ShrinkerUnresolvedReference
 -keep class org.depparse.Token { *; }
+#noinspection ShrinkerUnresolvedReference
+-keep class org.depparse.MWToken { *; }
+#noinspection ShrinkerUnresolvedReference
+-keep class org.udpipe.JNI { *; }
 
 # D Y N A M I C   O R   B Y   N A M E
 
