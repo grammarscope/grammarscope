@@ -18,7 +18,7 @@
       </SelectionState>
       <SelectionState runConfigName="GrammarScope.app_grammarscope_syntaxnet">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-04-05T08:15:50.520626913Z">
+        <DropdownSelection timestamp="2026-11-23T17:00:02.591400944Z">
           <Target type="DEFAULT_BOOT">
             <handle>
               <DeviceId pluginId="PhysicalDevice" identifier="serial=e7f518b7" />
