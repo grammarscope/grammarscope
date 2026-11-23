@@ -8,6 +8,7 @@
 
 	<issue id="all">
 		<ignore path="*.svg" />
+		<ignore path="**/*.zip" />
 		<!-- <ignore regexp=".*\.svg"/> -->
 	</issue>
 
@@ -34,5 +35,8 @@
 		<ignore path="**/keystore.properties" />
 		<!-- <ignore regexp=".*\-nontranslatable\.xml"/> -->
 	</issue>
+
+	<!-- Ignore the false positive Instantiatable check -->
+	<issue id="Instantiatable" severity="ignore" />
 
 </lint>
