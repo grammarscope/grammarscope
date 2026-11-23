@@ -493,7 +493,9 @@ JNICALL Java_org_syntaxnet_JNI_load(
     (void) j_type;
 
     if (!load_classes_and_constructors(env)) {
-        env->ThrowNew(env->FindClass(illegalStateExceptionClass), "Cannot load classes");
+        if (!env->ExceptionCheck()) {
+            env->ThrowNew(env->FindClass(illegalStateExceptionClass), "Cannot load classes");
+        }
         return 0;
     };
 

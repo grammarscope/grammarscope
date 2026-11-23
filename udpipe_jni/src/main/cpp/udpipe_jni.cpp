@@ -612,7 +612,9 @@ JNICALL Java_org_udpipe_JNI_load(
         jstring j_model_path) {
     (void) j_type;
     if (!load_classes_and_constructors(env)) {
-        env->ThrowNew(env->FindClass(illegalStateExceptionClass), "Cannot load classes");
+        if (!env->ExceptionCheck()) {
+            env->ThrowNew(env->FindClass(illegalStateExceptionClass), "Cannot load classes");
+        }
         return 0;
     };
 
