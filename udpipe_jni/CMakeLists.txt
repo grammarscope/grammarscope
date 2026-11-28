@@ -58,7 +58,7 @@ find_library(
 
 add_library(udpipe_inference SHARED IMPORTED)
 set_target_properties(udpipe_inference PROPERTIES IMPORTED_LOCATION ${CMAKE_SOURCE_DIR}/src/main/jniLibs/${ANDROID_ABI}/libudpipe_inference.so)
-#set_target_properties(udpipe_inference_android PROPERTIES IMPORTED_NO_SONAME 1)
+#set_target_properties(udpipe_inference PROPERTIES IMPORTED_NO_SONAME 1)
 set_property(TARGET udpipe_inference PROPERTY IMPORTED_NO_SONAME 1)
 
 # Specifies libraries CMake should link to your target library. You
