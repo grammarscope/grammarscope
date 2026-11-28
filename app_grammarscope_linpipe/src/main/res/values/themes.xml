@@ -1,10 +1,12 @@
 <resources>
-
-<!-- light -->
 <style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
+	<!-- <item name="isDark">false</item> -->
 	<item name="colorCustom">@color/md_theme_custom</item>
 	<item name="colorOnCustom">@color/md_theme_onCustom</item>
 	<item name="colorCustomVariant">@color/md_theme_customVariant</item>
+	<item name="colorOnCustomVariant">@color/md_theme_onCustomVariant</item>
+	<item name="colorCustomContainer">@color/md_theme_customContainer</item>
+	<item name="colorOnCustomContainer">@color/md_theme_}onCustomContainer</item>
 	<item name="colorSurface">@color/md_theme_surface</item>
 	<item name="colorOnSurface">@color/md_theme_onSurface</item>
 	<item name="colorSurfaceVariant">@color/md_theme_surfaceVariant</item>
