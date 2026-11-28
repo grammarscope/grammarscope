@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "319329747039",
+    "project_id": "grammarscope-linpipe",
+    "storage_bucket": "grammarscope-linpipe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319329747039:android:f7d3f0f42e7c609fbf1bea",
+        "android_client_info": {
+          "package_name": "org.grammarscope.linpipe.premium"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOgV3Tsmman3S3uELjTWXju-2msWdvxkY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

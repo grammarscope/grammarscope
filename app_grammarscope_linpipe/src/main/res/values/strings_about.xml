@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+	<string name="about_app_title" tools:keep="@string/about_app_title">GrammarScope</string>
+	<string name="about_app_logo_description" tools:keep="@string/about_app_logo_description">GrammarScope application</string>
+
+	<string name="about_linpipe_title" tools:keep="@string/about_linpipe_title">LinPipe</string>
+	<string name="about_linpipe_text" tools:keep="@string/about_linpipe_text">LinPipe is a trainable pipeline for tokenization, tagging, lemmatization and dependency parsing. LinPipe is language-agnostic and can be trained given annotated data in CoNLL-U format.</string>
+	<string name="about_linpipe_author" tools:keep="@string/about_linpipe_author">LinPipe team, Institute of Formal and Applied Linguistics, Faculty of Mathematics and Physics, Charles University, Czech Republic</string>
+	<string name="about_linpipe_copyright" tools:keep="@string/about_linpipe_copyright">© 2017 – 2025 Mozilla Public License 2.0</string>
+	<string name="about_linpipe_version" tools:keep="@string/about_linpipe_version">1.4</string>
+
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2019. Bernard Bou <1313ou@gmail.com>.
+  -->
+<resources>
+
+	<!-- package -->
+	<string name="app_package" translatable="false">org.grammarscope.linpipe.premium</string>
+	<string name="app_package_data" translatable="false">package:org.grammarscope.linpipe.premium</string>
+
+	<!-- history -->
+	<string name="history_provider_authority" translatable="false">org.grammarscope.linpipe.premium.history.provider</string>
+
+</resources>

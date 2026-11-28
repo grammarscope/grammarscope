@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="InconsistentArrays">
+
+	<!-- package -->
+	<string name="app_package" translatable="false" tools:keep="@string/app_package">org.grammarscope.linpipe</string>
+	<string name="app_package_data" translatable="false" tools:keep="@string/app_package_data">package:org.grammarscope.linpipe</string>
+
+	<!-- engine -->
+	<string name="engine_class" translatable="false" tools:keep="@string/engine_class">org.grammarscope.linpipe.LinPipeEngine</string>
+
+	<!-- service -->
+	<string name="bound_service" translatable="false" tools:keep="@string/bound_service">org.grammarscope.service.server.bound.linpipe.LinPipeBoundService</string>
+
+	<!-- search target override-->
+	<string name="search_target" translatable="false" tools:keep="@string/search_target">org.grammarscope.MainActivity</string>
+
+	<!-- labels: use default -->
+
+	<!-- download -->
+	<string name="sourceforge_site_url" translatable="false">https://sourceforge.net/projects/grammarscope-linpipe/files/current</string>
+	<string name="huggingface_site_url" translatable="false">https://huggingface.co/buckets/grammarscope/linpipe/resolve</string>
+	<string name="default_download_repo" translatable="false" tools:keep="@string/default_download_repo">@string/huggingface_site_url</string>
+
+	<!-- model files -->
+	<string-array name="core_model_files" translatable="false" tools:keep="@array/core_model_files">
+		<item>model.linpipe</item>
+	</string-array>
+
+	<!-- pos keys -->
+	<string name="poskey">upostag</string>
+	<string name="xposkey">xpostag</string>
+
+	<!-- history -->
+	<string name="history_provider_authority" translatable="false">org.grammarscope.linpipe.history.provider</string>
+
+</resources>
