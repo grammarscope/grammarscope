@@ -12,6 +12,7 @@
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/annotations" />
             <option value="$PROJECT_DIR$/app_grammarscope_corenlp" />
+            <option value="$PROJECT_DIR$/app_grammarscope_linpipe" />
             <option value="$PROJECT_DIR$/app_grammarscope_syntaxnet" />
             <option value="$PROJECT_DIR$/app_grammarscope_udpipe" />
             <option value="$PROJECT_DIR$/capture" />
@@ -29,6 +30,9 @@
             <option value="$PROJECT_DIR$/download_common" />
             <option value="$PROJECT_DIR$/grammarscope" />
             <option value="$PROJECT_DIR$/graph" />
+            <option value="$PROJECT_DIR$/linpipe_bound_server" />
+            <option value="$PROJECT_DIR$/linpipe_engine" />
+            <option value="$PROJECT_DIR$/linpipe_jni" />
             <option value="$PROJECT_DIR$/livedata" />
             <option value="$PROJECT_DIR$/others" />
             <option value="$PROJECT_DIR$/provider" />
