@@ -50,12 +50,14 @@ include(":coroutines")
 
 include(":syntaxnet_jni")
 include(":udpipe_jni")
+include(":linpipe_jni")
 include(":corenlp")
 
 // APP
 
 include(":app_grammarscope_syntaxnet")
 include("app_grammarscope_udpipe")
+include("app_grammarscope_linpipe")
 include("app_grammarscope_corenlp")
 
 // SERVICE
@@ -81,6 +83,12 @@ include(":result")
 include(":udpipe_engine")
 include(":udpipe_bound_server")
 //include (":udpipe_messenger_server")
+
+// LINPIPE
+
+include(":linpipe_engine")
+include(":linpipe_bound_server")
+//include (":linpipe_messenger_server")
 
 // SYNTAXNET
 
