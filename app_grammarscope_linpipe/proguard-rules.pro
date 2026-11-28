@@ -27,12 +27,12 @@
 #noinspection ShrinkerUnresolvedReference
 -keep class org.depparse.MWToken { *; }
 #noinspection ShrinkerUnresolvedReference
--keep class org.udpipe.JNI { *; }
+-keep class org.linpipe.JNI { *; }
 
 # D Y N A M I C   O R   B Y   N A M E
 
--keep class org.grammarscope.udpipe.UDPipeEngine { *; }
--keep class org.grammarscope.service.server.bound.udpipe.UDPipeBoundService { *; }
+-keep class org.grammarscope.linpipe.LinPipeEngine { *; }
+-keep class org.grammarscope.service.server.bound.linpipe.LinPipeBoundService { *; }
 -keep class org.grammarscope.service.client.DepParseBoundClient { *; }
 -keep class org.depparse.common.AboutFragment { *; }
 -keep class com.bbou.download.UpdateFragment { *; }
