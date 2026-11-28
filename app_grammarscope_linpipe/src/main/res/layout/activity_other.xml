@@ -34,7 +34,7 @@
 
             <include layout="@layout/inc_grammarscope_syntaxnet_premium" />
 
-            <include layout="@layout/inc_grammarscope_udpipe" />-->
+            <include layout="@layout/inc_grammarscope_udpipe" />
 
             <include layout="@layout/inc_grammarscope_udpipe_premium" />
 
@@ -44,7 +44,7 @@
 
             <!--<include layout="@layout/inc_grammarscope_linpipe" />-->
 
-            <include layout="@layout/inc_grammarscope_linpipe.premium" />
+            <include layout="@layout/inc_grammarscope_linpipe_premium" />
 
             <!-- semantikos -->
             <include layout="@layout/inc_semantikos" />
